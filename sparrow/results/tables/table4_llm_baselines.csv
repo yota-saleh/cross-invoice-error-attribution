@@ -1,0 +1,6 @@
+System,n answerable,answer acc,answer+evidence acc (primary),evidence precision,evidence recall,mean abs error (USD),s/question
+S1,58,0.069,0.017,0.218,0.223,19488.236,121.249
+S2,58,0.241,0.138,0.378,0.313,12056.662,89.723
+S2+calc,58,0.293,0.276,0.672,0.355,10559.877,<0.01
+S3,58,0.931,0.931,1.000,0.982,0.000,<0.01
+S0,58,0.931,0.931,1.000,0.982,0.000,<0.01

@@ -1,0 +1,18 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# downloaded or regenerated data (see the corpus READMEs)
+*/data/raw/
+*/data/processed/ocr/
+*/data/processed/features/
+*/data/processed/embed_cache.npz
+
+# trained models are distributed as a GitHub release asset
+*/checkpoints/
+
+# local unmasked copies
+*/release/

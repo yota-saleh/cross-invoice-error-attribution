@@ -1,0 +1,5 @@
+Extractor,company,address,date,total,iva,invoice_number,nif_seller,nif_buyer,company (fuzzy>=88),address (fuzzy>=88),invoice_number (fuzzy>=88)
+OCR + rules,0.354,0.062,0.700,0.477,0.138,0.199,0.541,0.359,0.529,0.249,0.267
+Tagger; hand features only (1 seed),0.256,0.065,0.876,0.801,0.631,0.258,0.663,0.818,0.352,0.323,0.409
+Tagger; frozen LayoutLMv3 + hand (2 seeds),0.369 ± 0.010,0.084 ± 0.001,0.874 ± 0.001,0.872 ± 0.000,0.760 ± 0.001,0.265 ± 0.002,0.731 ± 0.001,0.855 ± 0.006,0.497 ± 0.008,0.399 ± 0.006,0.412 ± 0.008
+Ceiling: weak labels decoded from the same OCR,0.575,0.117,0.890,0.941,0.855,0.307,0.805,0.917,0.732,0.496,0.493

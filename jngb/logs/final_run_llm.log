@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2495.61it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+OMP: Warning #96: Cannot form a team with 8 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+[20:47:45] subset: 100 questions
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<00:57,  5.82it/s]Loading weights:   7%|▋         | 23/338 [00:00<00:03, 97.43it/s]Loading weights:  11%|█         | 36/338 [00:00<00:03, 96.43it/s]Loading weights:  14%|█▍        | 47/338 [00:00<00:03, 89.24it/s]Loading weights:  17%|█▋        | 59/338 [00:00<00:03, 91.93it/s]Loading weights:  20%|██        | 69/338 [00:00<00:03, 85.92it/s]Loading weights:  23%|██▎       | 78/338 [00:00<00:03, 80.49it/s]Loading weights:  26%|██▌       | 88/338 [00:01<00:02, 84.36it/s]Loading weights:  32%|███▏      | 107/338 [00:01<00:02, 103.13it/s]Loading weights:  35%|███▍      | 118/338 [00:01<00:02, 95.98it/s] Loading weights:  38%|███▊      | 128/338 [00:01<00:02, 81.49it/s]Loading weights:  43%|████▎     | 145/338 [00:01<00:02, 95.91it/s]Loading weights:  46%|████▌     | 155/338 [00:01<00:02, 88.62it/s]Loading weights:  50%|████▉     | 168/338 [00:01<00:01, 89.96it/s]Loading weights:  53%|█████▎    | 178/338 [00:02<00:01, 80.86it/s]Loading weights:  55%|█████▌    | 187/338 [00:02<00:02, 71.94it/s]Loading weights:  58%|█████▊    | 196/338 [00:02<00:02, 66.17it/s]Loading weights:  62%|██████▏   | 209/338 [00:02<00:01, 70.25it/s]Loading weights:  65%|██████▌   | 221/338 [00:02<00:01, 72.71it/s]Loading weights:  69%|██████▊   | 232/338 [00:02<00:01, 69.36it/s]Loading weights:  74%|███████▍  | 251/338 [00:03<00:01, 84.79it/s]Loading weights:  77%|███████▋  | 260/338 [00:03<00:01, 75.83it/s]Loading weights:  80%|███████▉  | 269/338 [00:03<00:00, 70.28it/s]Loading weights:  83%|████████▎ | 280/338 [00:03<00:00, 75.56it/s]Loading weights:  86%|████████▋ | 292/338 [00:03<00:00, 69.28it/s]Loading weights:  92%|█████████▏| 312/338 [00:03<00:00, 86.74it/s]Loading weights:  95%|█████████▍| 321/338 [00:03<00:00, 84.76it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 83.14it/s]
+[21:02:13] S2 10/100  mean 86.0s/q  mean prompt 1450 tok
+[21:16:30] S2 20/100  mean 85.9s/q  mean prompt 1475 tok
+[21:29:44] S2 30/100  mean 83.7s/q  mean prompt 1465 tok
+[21:44:58] S2 40/100  mean 85.6s/q  mean prompt 1491 tok
+[21:59:12] S2 50/100  mean 85.6s/q  mean prompt 1504 tok
+[22:13:58] S2 60/100  mean 86.1s/q  mean prompt 1507 tok
+[22:27:34] S2 70/100  mean 85.4s/q  mean prompt 1506 tok
+[22:41:06] S2 80/100  mean 84.9s/q  mean prompt 1505 tok
+[22:55:45] S2 90/100  mean 85.2s/q  mean prompt 1504 tok
+[23:11:45] S2 100/100  mean 86.3s/q  mean prompt 1505 tok
+[23:28:46] S1 10/100  mean 102.0s/q  mean prompt 1678 tok
+[23:45:33] S1 20/100  mean 101.4s/q  mean prompt 1687 tok
+[00:00:09] S1 30/100  mean 96.8s/q  mean prompt 1660 tok
+[00:17:05] S1 40/100  mean 98.0s/q  mean prompt 1682 tok
+[00:33:34] S1 50/100  mean 98.2s/q  mean prompt 1676 tok
+[00:50:10] S1 60/100  mean 98.4s/q  mean prompt 1676 tok
+[01:06:29] S1 70/100  mean 98.3s/q  mean prompt 1674 tok
+[01:22:02] S1 80/100  mean 97.7s/q  mean prompt 1679 tok
+[01:38:50] S1 90/100  mean 98.0s/q  mean prompt 1690 tok
+[01:55:30] S1 100/100  mean 98.2s/q  mean prompt 1703 tok
+[01:55:31] done: S2 primary=0.180, S1 primary=0.056, S0 primary=0.944, S2+calc primary=0.449, S3 primary=0.933

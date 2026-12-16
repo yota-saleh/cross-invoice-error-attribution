@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software or the question benchmarks, please cite it as below."
+title: "Where Cross-Invoice Answers Go Wrong: code and data"
+type: software
+license: MIT
+repository-code: "https://github.com/yota-saleh/cross-invoice-error-attribution"
+version: "1.0"
+date-released: "2026-12-16"
+authors:
+  - family-names: Al-Zoghby
+    given-names: Aya M.
+    affiliation: New Giza University
+  - family-names: Saleh
+    given-names: Aya S.
+    affiliation: Damietta University
+    email: aya.saleh92@gmail.com
+  - family-names: Ebada
+    given-names: Ahmed
+    affiliation: Damietta University
+  - family-names: Shaalan
+    given-names: Khaled
+    affiliation: The British University in Dubai
+keywords:
+  - retrieval-augmented generation
+  - invoice processing
+  - information extraction
+  - error propagation
+  - selective prediction
+preferred-citation:
+  type: article
+  title: "Where Cross-Invoice Answers Go Wrong: Attributing Extraction Errors in Retrieval-Augmented Question Answering over Invoice Collections"
+  authors:
+    - family-names: Al-Zoghby
+      given-names: Aya M.
+    - family-names: Saleh
+      given-names: Aya S.
+    - family-names: Ebada
+      given-names: Ahmed
+    - family-names: Shaalan
+      given-names: Khaled
+  year: 2026
+  status: submitted

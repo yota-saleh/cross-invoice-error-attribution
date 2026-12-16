@@ -1,0 +1,6 @@
+<venv>\Lib\site-packages\numpy\_core\fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+<venv>\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tables: ['table10_omission_guard.md', 'table11_bootstrap.md', 'table12_date_text_ablation.md', 'table1_extraction.md', 'table2_retrieval_router.md', 'table3_natural_qa.md', 'table4_llm_baselines.md', 'table5_topk_vs_sql.md', 'table6_corruption_sweep.md', 'table7_error_decomposition.md', 'table8_selective_answering.md', 'table9_validation.md']
+figures: ['fig1_accuracy_vs_corruption.png', 'fig2_risk_coverage.png']

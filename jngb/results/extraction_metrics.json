@@ -1,0 +1,358 @@
+{
+ "ocr_regex": {
+  "invoice_id": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "vendor": {
+   "exact_match": 0.955,
+   "precision": 0.955,
+   "recall": 0.955,
+   "f1": 0.955
+  },
+  "recipient": {
+   "exact_match": 0.94,
+   "precision": 0.94,
+   "recall": 0.94,
+   "f1": 0.94
+  },
+  "date": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "subtotal": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "vat": {
+   "exact_match": 0.995,
+   "precision": 1.0,
+   "recall": 0.9931972789115646,
+   "f1": 0.9965870307167235
+  },
+  "discount": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "total": {
+   "exact_match": 0.995,
+   "precision": 1.0,
+   "recall": 0.995,
+   "f1": 0.9974937343358395
+  },
+  "line_items": {
+   "precision": 0.9773539928486293,
+   "recall": 0.922384701912261,
+   "f1": 0.9490740740740741,
+   "tp": 820,
+   "pred": 839,
+   "gold": 889
+  }
+ },
+ "label_ceiling_given_ocr": {
+  "invoice_id": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "vendor": {
+   "exact_match": 0.955,
+   "precision": 0.955,
+   "recall": 0.955,
+   "f1": 0.955
+  },
+  "recipient": {
+   "exact_match": 0.94,
+   "precision": 0.94,
+   "recall": 0.94,
+   "f1": 0.94
+  },
+  "date": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "subtotal": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "vat": {
+   "exact_match": 0.995,
+   "precision": 1.0,
+   "recall": 0.9931972789115646,
+   "f1": 0.9965870307167235
+  },
+  "discount": {
+   "exact_match": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "total": {
+   "exact_match": 0.995,
+   "precision": 1.0,
+   "recall": 0.995,
+   "f1": 0.9974937343358395
+  },
+  "line_items": {
+   "precision": 0.9761904761904762,
+   "recall": 0.968503937007874,
+   "f1": 0.9723320158102767,
+   "tp": 861,
+   "pred": 882,
+   "gold": 889
+  }
+ },
+ "tagger_layoutlmv3": {
+  "seeds": [
+   {
+    "invoice_id": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vendor": {
+     "exact_match": 0.955,
+     "precision": 0.955,
+     "recall": 0.955,
+     "f1": 0.955
+    },
+    "recipient": {
+     "exact_match": 0.94,
+     "precision": 0.94,
+     "recall": 0.94,
+     "f1": 0.94
+    },
+    "date": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "subtotal": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vat": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.9931972789115646,
+     "f1": 0.9965870307167235
+    },
+    "discount": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "total": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.995,
+     "f1": 0.9974937343358395
+    },
+    "line_items": {
+     "precision": 0.9784580498866213,
+     "recall": 0.9707536557930259,
+     "f1": 0.9745906267645398,
+     "tp": 863,
+     "pred": 882,
+     "gold": 889
+    }
+   },
+   {
+    "invoice_id": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vendor": {
+     "exact_match": 0.955,
+     "precision": 0.955,
+     "recall": 0.955,
+     "f1": 0.955
+    },
+    "recipient": {
+     "exact_match": 0.935,
+     "precision": 0.935,
+     "recall": 0.935,
+     "f1": 0.935
+    },
+    "date": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "subtotal": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vat": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.9931972789115646,
+     "f1": 0.9965870307167235
+    },
+    "discount": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "total": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.995,
+     "f1": 0.9974937343358395
+    },
+    "line_items": {
+     "precision": 0.9762174405436014,
+     "recall": 0.96962879640045,
+     "f1": 0.9729119638826186,
+     "tp": 862,
+     "pred": 883,
+     "gold": 889
+    }
+   }
+  ]
+ },
+ "tagger_hand": {
+  "seeds": [
+   {
+    "invoice_id": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vendor": {
+     "exact_match": 0.92,
+     "precision": 0.92,
+     "recall": 0.92,
+     "f1": 0.92
+    },
+    "recipient": {
+     "exact_match": 0.94,
+     "precision": 0.94,
+     "recall": 0.94,
+     "f1": 0.94
+    },
+    "date": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "subtotal": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vat": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.9931972789115646,
+     "f1": 0.9965870307167235
+    },
+    "discount": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.9902912621359223,
+     "f1": 0.9951219512195122
+    },
+    "total": {
+     "exact_match": 0.995,
+     "precision": 0.995,
+     "recall": 0.995,
+     "f1": 0.995
+    },
+    "line_items": {
+     "precision": 0.9739229024943311,
+     "recall": 0.9662542182227222,
+     "f1": 0.9700734048560136,
+     "tp": 859,
+     "pred": 882,
+     "gold": 889
+    }
+   },
+   {
+    "invoice_id": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vendor": {
+     "exact_match": 0.94,
+     "precision": 0.94,
+     "recall": 0.94,
+     "f1": 0.94
+    },
+    "recipient": {
+     "exact_match": 0.935,
+     "precision": 0.935,
+     "recall": 0.935,
+     "f1": 0.935
+    },
+    "date": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "subtotal": {
+     "exact_match": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "vat": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.9931972789115646,
+     "f1": 0.9965870307167235
+    },
+    "discount": {
+     "exact_match": 0.995,
+     "precision": 1.0,
+     "recall": 0.9902912621359223,
+     "f1": 0.9951219512195122
+    },
+    "total": {
+     "exact_match": 0.995,
+     "precision": 0.995,
+     "recall": 0.995,
+     "f1": 0.995
+    },
+    "line_items": {
+     "precision": 0.9773242630385488,
+     "recall": 0.96962879640045,
+     "f1": 0.9734613212874084,
+     "tp": 862,
+     "pred": 882,
+     "gold": 889
+    }
+   }
+  ]
+ }
+}

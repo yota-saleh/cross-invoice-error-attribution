@@ -1,0 +1,25 @@
+[01:57:07] 534 test questions (484 answerable); 746 router-training questions; 493 invoices
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2739.77it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+OMP: Warning #96: Cannot form a team with 8 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+[01:57:33] router accuracy on held-out phrasings: 0.871
+[01:57:37] training cross-fitted risk models
+[01:57:43] natural: S0 primary=0.872, S2+calc primary=0.256, S3 primary=0.853
+[01:58:05] retrieval recall@5: {"S2_records": {"bm25": 0.315, "dense": 0.204, "hybrid": 0.371}, "S1_ocr_text": {"bm25": 0.318, "dense": 0.047, "hybrid": 0.261}}
+[01:58:05] validation (natural): {"conf_only": {"auroc": 0.5180404723755266, "pr_auc": 0.25111589563500913, "n": 493, "n_errors": 82}, "validation_aware": {"auroc": 0.5231588629754911, "pr_auc": 0.32501340740027335, "n": 493, "n_errors": 82}} | gold-label diagnoses {'consistent': 433, 'unverifiable': 36, 'item_missing_or_extra': 11, 'item_amount_disagrees': 11, 'net_total_disagrees': 1, 'gross_total_disagrees': 1}
+[01:58:18] sweep 6/84
+[01:58:32] sweep 12/84
+[01:58:43] sweep 18/84
+[01:58:56] sweep 24/84
+[01:59:08] sweep 30/84
+[01:59:19] sweep 36/84
+[01:59:31] sweep 42/84
+[01:59:43] sweep 48/84
+[01:59:55] sweep 54/84
+[02:00:07] sweep 60/84
+[02:00:20] sweep 66/84
+[02:00:33] sweep 72/84
+[02:00:47] sweep 78/84
+[02:01:00] sweep 84/84
+[02:01:01] done; wrote results/qa_results.json

@@ -1,0 +1,466 @@
+{
+ "cross_fitted": {
+  "ocr_layout_rules": {
+   "seeds": [
+    {
+     "invoice_no": {
+      "exact_match": 0.9979716024340771
+     },
+     "date": {
+      "exact_match": 1.0
+     },
+     "seller": {
+      "exact_match": 0.9452332657200812
+     },
+     "client": {
+      "exact_match": 0.9614604462474645
+     },
+     "seller_tax_id": {
+      "exact_match": 0.9858012170385395
+     },
+     "client_tax_id": {
+      "exact_match": 0.9959432048681541
+     },
+     "iban": {
+      "exact_match": 0.5943204868154158
+     },
+     "net_total": {
+      "exact_match": 0.9959432048681541
+     },
+     "vat_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "gross_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "line_items": {
+      "precision": 0.9437564499484005,
+      "recall": 0.9560899111343439,
+      "f1": 0.9498831472344846,
+      "tp": 1829,
+      "pred": 1938,
+      "gold": 1913
+     }
+    }
+   ]
+  },
+  "label_ceiling_given_ocr": {
+   "seeds": [
+    {
+     "invoice_no": {
+      "exact_match": 0.9979716024340771
+     },
+     "date": {
+      "exact_match": 1.0
+     },
+     "seller": {
+      "exact_match": 0.9452332657200812
+     },
+     "client": {
+      "exact_match": 0.9614604462474645
+     },
+     "seller_tax_id": {
+      "exact_match": 0.9858012170385395
+     },
+     "client_tax_id": {
+      "exact_match": 0.9959432048681541
+     },
+     "iban": {
+      "exact_match": 0.5943204868154158
+     },
+     "net_total": {
+      "exact_match": 1.0
+     },
+     "vat_total": {
+      "exact_match": 1.0
+     },
+     "gross_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "line_items": {
+      "precision": 0.9801359121798223,
+      "recall": 0.9801359121798223,
+      "f1": 0.9801359121798223,
+      "tp": 1875,
+      "pred": 1913,
+      "gold": 1913
+     }
+    }
+   ]
+  },
+  "tagger_layoutlmv3": {
+   "seeds": [
+    {
+     "invoice_no": {
+      "exact_match": 0.9979716024340771
+     },
+     "date": {
+      "exact_match": 1.0
+     },
+     "seller": {
+      "exact_match": 0.9452332657200812
+     },
+     "client": {
+      "exact_match": 0.9614604462474645
+     },
+     "seller_tax_id": {
+      "exact_match": 0.9858012170385395
+     },
+     "client_tax_id": {
+      "exact_match": 0.9959432048681541
+     },
+     "iban": {
+      "exact_match": 0.5943204868154158
+     },
+     "net_total": {
+      "exact_match": 0.9939148073022313
+     },
+     "vat_total": {
+      "exact_match": 0.9878296146044625
+     },
+     "gross_total": {
+      "exact_match": 0.9959432048681541
+     },
+     "line_items": {
+      "precision": 0.9396284829721362,
+      "recall": 0.9519079979090433,
+      "f1": 0.9457283822383795,
+      "tp": 1821,
+      "pred": 1938,
+      "gold": 1913
+     }
+    },
+    {
+     "invoice_no": {
+      "exact_match": 0.9979716024340771
+     },
+     "date": {
+      "exact_match": 1.0
+     },
+     "seller": {
+      "exact_match": 0.9452332657200812
+     },
+     "client": {
+      "exact_match": 0.9614604462474645
+     },
+     "seller_tax_id": {
+      "exact_match": 0.9858012170385395
+     },
+     "client_tax_id": {
+      "exact_match": 0.9959432048681541
+     },
+     "iban": {
+      "exact_match": 0.5943204868154158
+     },
+     "net_total": {
+      "exact_match": 0.9959432048681541
+     },
+     "vat_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "gross_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "line_items": {
+      "precision": 0.9396284829721362,
+      "recall": 0.9519079979090433,
+      "f1": 0.9457283822383795,
+      "tp": 1821,
+      "pred": 1938,
+      "gold": 1913
+     }
+    }
+   ]
+  },
+  "tagger_hand": {
+   "seeds": [
+    {
+     "invoice_no": {
+      "exact_match": 0.9979716024340771
+     },
+     "date": {
+      "exact_match": 1.0
+     },
+     "seller": {
+      "exact_match": 0.9452332657200812
+     },
+     "client": {
+      "exact_match": 0.9614604462474645
+     },
+     "seller_tax_id": {
+      "exact_match": 0.9858012170385395
+     },
+     "client_tax_id": {
+      "exact_match": 0.9959432048681541
+     },
+     "iban": {
+      "exact_match": 0.5943204868154158
+     },
+     "net_total": {
+      "exact_match": 0.9959432048681541
+     },
+     "vat_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "gross_total": {
+      "exact_match": 0.9979716024340771
+     },
+     "line_items": {
+      "precision": 0.9437564499484005,
+      "recall": 0.9560899111343439,
+      "f1": 0.9498831472344846,
+      "tp": 1829,
+      "pred": 1938,
+      "gold": 1913
+     }
+    }
+   ]
+  }
+ },
+ "official_split": {
+  "validation": {
+   "ocr_layout_rules": {
+    "invoice_no": {
+     "exact_match": 1.0
+    },
+    "date": {
+     "exact_match": 1.0
+    },
+    "seller": {
+     "exact_match": 0.98
+    },
+    "client": {
+     "exact_match": 1.0
+    },
+    "seller_tax_id": {
+     "exact_match": 0.98
+    },
+    "client_tax_id": {
+     "exact_match": 1.0
+    },
+    "iban": {
+     "exact_match": 0.66
+    },
+    "net_total": {
+     "exact_match": 1.0
+    },
+    "vat_total": {
+     "exact_match": 1.0
+    },
+    "gross_total": {
+     "exact_match": 1.0
+    },
+    "line_items": {
+     "precision": 0.946078431372549,
+     "recall": 0.9747474747474747,
+     "f1": 0.9601990049751243,
+     "tp": 193,
+     "pred": 204,
+     "gold": 198
+    }
+   },
+   "label_ceiling_given_ocr": {
+    "invoice_no": {
+     "exact_match": 1.0
+    },
+    "date": {
+     "exact_match": 1.0
+    },
+    "seller": {
+     "exact_match": 0.98
+    },
+    "client": {
+     "exact_match": 1.0
+    },
+    "seller_tax_id": {
+     "exact_match": 0.98
+    },
+    "client_tax_id": {
+     "exact_match": 1.0
+    },
+    "iban": {
+     "exact_match": 0.66
+    },
+    "net_total": {
+     "exact_match": 1.0
+    },
+    "vat_total": {
+     "exact_match": 1.0
+    },
+    "gross_total": {
+     "exact_match": 1.0
+    },
+    "line_items": {
+     "precision": 0.9899497487437185,
+     "recall": 0.9949494949494949,
+     "f1": 0.9924433249370276,
+     "tp": 197,
+     "pred": 199,
+     "gold": 198
+    }
+   },
+   "tagger_layoutlmv3_official_train": {
+    "invoice_no": {
+     "exact_match": 1.0
+    },
+    "date": {
+     "exact_match": 1.0
+    },
+    "seller": {
+     "exact_match": 0.98
+    },
+    "client": {
+     "exact_match": 1.0
+    },
+    "seller_tax_id": {
+     "exact_match": 0.98
+    },
+    "client_tax_id": {
+     "exact_match": 1.0
+    },
+    "iban": {
+     "exact_match": 0.66
+    },
+    "net_total": {
+     "exact_match": 1.0
+    },
+    "vat_total": {
+     "exact_match": 1.0
+    },
+    "gross_total": {
+     "exact_match": 1.0
+    },
+    "line_items": {
+     "precision": 0.946078431372549,
+     "recall": 0.9747474747474747,
+     "f1": 0.9601990049751243,
+     "tp": 193,
+     "pred": 204,
+     "gold": 198
+    }
+   }
+  },
+  "test": {
+   "ocr_layout_rules": {
+    "invoice_no": {
+     "exact_match": 1.0
+    },
+    "date": {
+     "exact_match": 1.0
+    },
+    "seller": {
+     "exact_match": 0.9230769230769231
+    },
+    "client": {
+     "exact_match": 0.9615384615384616
+    },
+    "seller_tax_id": {
+     "exact_match": 0.9615384615384616
+    },
+    "client_tax_id": {
+     "exact_match": 1.0
+    },
+    "iban": {
+     "exact_match": 0.6538461538461539
+    },
+    "net_total": {
+     "exact_match": 1.0
+    },
+    "vat_total": {
+     "exact_match": 1.0
+    },
+    "gross_total": {
+     "exact_match": 0.9615384615384616
+    },
+    "line_items": {
+     "precision": 0.9905660377358491,
+     "recall": 0.9905660377358491,
+     "f1": 0.9905660377358491,
+     "tp": 105,
+     "pred": 106,
+     "gold": 106
+    }
+   },
+   "label_ceiling_given_ocr": {
+    "invoice_no": {
+     "exact_match": 1.0
+    },
+    "date": {
+     "exact_match": 1.0
+    },
+    "seller": {
+     "exact_match": 0.9230769230769231
+    },
+    "client": {
+     "exact_match": 0.9615384615384616
+    },
+    "seller_tax_id": {
+     "exact_match": 0.9615384615384616
+    },
+    "client_tax_id": {
+     "exact_match": 1.0
+    },
+    "iban": {
+     "exact_match": 0.6538461538461539
+    },
+    "net_total": {
+     "exact_match": 1.0
+    },
+    "vat_total": {
+     "exact_match": 1.0
+    },
+    "gross_total": {
+     "exact_match": 0.9615384615384616
+    },
+    "line_items": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 106,
+     "pred": 106,
+     "gold": 106
+    }
+   },
+   "tagger_layoutlmv3_official_train": {
+    "invoice_no": {
+     "exact_match": 1.0
+    },
+    "date": {
+     "exact_match": 1.0
+    },
+    "seller": {
+     "exact_match": 0.9230769230769231
+    },
+    "client": {
+     "exact_match": 0.9615384615384616
+    },
+    "seller_tax_id": {
+     "exact_match": 0.9615384615384616
+    },
+    "client_tax_id": {
+     "exact_match": 1.0
+    },
+    "iban": {
+     "exact_match": 0.6538461538461539
+    },
+    "net_total": {
+     "exact_match": 1.0
+    },
+    "vat_total": {
+     "exact_match": 0.9615384615384616
+    },
+    "gross_total": {
+     "exact_match": 0.9615384615384616
+    },
+    "line_items": {
+     "precision": 0.9905660377358491,
+     "recall": 0.9905660377358491,
+     "f1": 0.9905660377358491,
+     "tp": 105,
+     "pred": 106,
+     "gold": 106
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+[20:44:06] 562 test questions (502 answerable); 753 router-training questions
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2192.44it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+OMP: Warning #96: Cannot form a team with 8 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+[20:44:35] router accuracy on held-out phrasings: 0.932
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2445.79it/s]
+[20:44:40] training cross-fitted risk models
+[20:44:43] natural: S0 primary=0.946, S2+calc primary=0.524, S3 primary=0.934
+[20:45:02] retrieval: {"S2_records": {"bm25": 0.756, "dense": 0.498, "hybrid": 0.711}, "S1_ocr_text": {"bm25": 0.836, "dense": 0.481, "hybrid": 0.801}}
+[20:45:02] validation (natural): {"conf_only": {"auroc": 0.8182264799803488, "pr_auc": 0.5674262864865143, "n": 200, "n_errors": 23}, "validation_aware": {"auroc": 0.9221321542618521, "pr_auc": 0.7284896635371982, "n": 200, "n_errors": 23}}
+[20:45:12] sweep 6/84
+[20:45:21] sweep 12/84
+[20:45:31] sweep 18/84
+[20:45:40] sweep 24/84
+[20:45:49] sweep 30/84
+[20:45:58] sweep 36/84
+[20:46:08] sweep 42/84
+[20:46:17] sweep 48/84
+[20:46:26] sweep 54/84
+[20:46:35] sweep 60/84
+[20:46:44] sweep 66/84
+[20:46:53] sweep 72/84
+[20:47:03] sweep 78/84
+[20:47:12] sweep 84/84
+[20:47:13] done; wrote results/qa_results.json

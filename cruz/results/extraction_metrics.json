@@ -1,0 +1,270 @@
+{
+ "cross_fitted": {
+  "ocr_layout_rules": {
+   "seeds": [
+    {
+     "company": {
+      "exact_match": 0.35359116022099446,
+      "exact_match_when_gold_present": 0.3726346433770015,
+      "fuzzy_match": 0.5290055248618785,
+      "n_gold_present": 687
+     },
+     "address": {
+      "exact_match": 0.062154696132596686,
+      "exact_match_when_gold_present": 0.03857142857142857,
+      "fuzzy_match": 0.24861878453038674,
+      "n_gold_present": 700
+     },
+     "date": {
+      "exact_match": 0.7002762430939227,
+      "exact_match_when_gold_present": 0.7002762430939227,
+      "fuzzy_match": 0.7002762430939227,
+      "n_gold_present": 724
+     },
+     "total": {
+      "exact_match": 0.47651933701657456,
+      "exact_match_when_gold_present": 0.47651933701657456,
+      "fuzzy_match": 0.47651933701657456,
+      "n_gold_present": 724
+     },
+     "iva": {
+      "exact_match": 0.13812154696132597,
+      "exact_match_when_gold_present": 0.0,
+      "fuzzy_match": 0.13812154696132597,
+      "n_gold_present": 622
+     },
+     "invoice_number": {
+      "exact_match": 0.19889502762430938,
+      "exact_match_when_gold_present": 0.18555240793201133,
+      "fuzzy_match": 0.26657458563535913,
+      "n_gold_present": 706
+     },
+     "nif_seller": {
+      "exact_match": 0.5414364640883977,
+      "exact_match_when_gold_present": 0.5375722543352601,
+      "fuzzy_match": 0.5414364640883977,
+      "n_gold_present": 692
+     },
+     "nif_buyer": {
+      "exact_match": 0.35911602209944754,
+      "exact_match_when_gold_present": 0.32038834951456313,
+      "fuzzy_match": 0.35911602209944754,
+      "n_gold_present": 618
+     }
+    }
+   ]
+  },
+  "label_ceiling_given_ocr": {
+   "seeds": [
+    {
+     "company": {
+      "exact_match": 0.574585635359116,
+      "exact_match_when_gold_present": 0.5516739446870451,
+      "fuzzy_match": 0.7320441988950276,
+      "n_gold_present": 687
+     },
+     "address": {
+      "exact_match": 0.11740331491712708,
+      "exact_match_when_gold_present": 0.08714285714285715,
+      "fuzzy_match": 0.4958563535911602,
+      "n_gold_present": 700
+     },
+     "date": {
+      "exact_match": 0.8895027624309392,
+      "exact_match_when_gold_present": 0.8895027624309392,
+      "fuzzy_match": 0.8895027624309392,
+      "n_gold_present": 724
+     },
+     "total": {
+      "exact_match": 0.9406077348066298,
+      "exact_match_when_gold_present": 0.9406077348066298,
+      "fuzzy_match": 0.9406077348066298,
+      "n_gold_present": 724
+     },
+     "iva": {
+      "exact_match": 0.8549723756906077,
+      "exact_match_when_gold_present": 0.8311897106109325,
+      "fuzzy_match": 0.8549723756906077,
+      "n_gold_present": 622
+     },
+     "invoice_number": {
+      "exact_match": 0.30662983425414364,
+      "exact_match_when_gold_present": 0.28895184135977336,
+      "fuzzy_match": 0.4930939226519337,
+      "n_gold_present": 706
+     },
+     "nif_seller": {
+      "exact_match": 0.8052486187845304,
+      "exact_match_when_gold_present": 0.796242774566474,
+      "fuzzy_match": 0.8052486187845304,
+      "n_gold_present": 692
+     },
+     "nif_buyer": {
+      "exact_match": 0.9171270718232044,
+      "exact_match_when_gold_present": 0.9029126213592233,
+      "fuzzy_match": 0.9171270718232044,
+      "n_gold_present": 618
+     }
+    }
+   ]
+  },
+  "tagger_layoutlmv3": {
+   "seeds": [
+    {
+     "company": {
+      "exact_match": 0.3784530386740331,
+      "exact_match_when_gold_present": 0.3697234352256186,
+      "fuzzy_match": 0.505524861878453,
+      "n_gold_present": 687
+     },
+     "address": {
+      "exact_match": 0.08287292817679558,
+      "exact_match_when_gold_present": 0.06,
+      "fuzzy_match": 0.393646408839779,
+      "n_gold_present": 700
+     },
+     "date": {
+      "exact_match": 0.8756906077348067,
+      "exact_match_when_gold_present": 0.8756906077348067,
+      "fuzzy_match": 0.8756906077348067,
+      "n_gold_present": 724
+     },
+     "total": {
+      "exact_match": 0.8715469613259669,
+      "exact_match_when_gold_present": 0.8715469613259669,
+      "fuzzy_match": 0.8715469613259669,
+      "n_gold_present": 724
+     },
+     "iva": {
+      "exact_match": 0.7596685082872928,
+      "exact_match_when_gold_present": 0.72508038585209,
+      "fuzzy_match": 0.7596685082872928,
+      "n_gold_present": 622
+     },
+     "invoice_number": {
+      "exact_match": 0.26243093922651933,
+      "exact_match_when_gold_present": 0.2535410764872521,
+      "fuzzy_match": 0.40331491712707185,
+      "n_gold_present": 706
+     },
+     "nif_seller": {
+      "exact_match": 0.7292817679558011,
+      "exact_match_when_gold_present": 0.7182080924855492,
+      "fuzzy_match": 0.7292817679558011,
+      "n_gold_present": 692
+     },
+     "nif_buyer": {
+      "exact_match": 0.8604972375690608,
+      "exact_match_when_gold_present": 0.8559870550161812,
+      "fuzzy_match": 0.8604972375690608,
+      "n_gold_present": 618
+     }
+    },
+    {
+     "company": {
+      "exact_match": 0.35911602209944754,
+      "exact_match_when_gold_present": 0.3508005822416303,
+      "fuzzy_match": 0.4889502762430939,
+      "n_gold_present": 687
+     },
+     "address": {
+      "exact_match": 0.08425414364640885,
+      "exact_match_when_gold_present": 0.06142857142857143,
+      "fuzzy_match": 0.4046961325966851,
+      "n_gold_present": 700
+     },
+     "date": {
+      "exact_match": 0.8729281767955801,
+      "exact_match_when_gold_present": 0.8729281767955801,
+      "fuzzy_match": 0.8729281767955801,
+      "n_gold_present": 724
+     },
+     "total": {
+      "exact_match": 0.8715469613259669,
+      "exact_match_when_gold_present": 0.8715469613259669,
+      "fuzzy_match": 0.8715469613259669,
+      "n_gold_present": 724
+     },
+     "iva": {
+      "exact_match": 0.761049723756906,
+      "exact_match_when_gold_present": 0.7282958199356914,
+      "fuzzy_match": 0.761049723756906,
+      "n_gold_present": 622
+     },
+     "invoice_number": {
+      "exact_match": 0.26657458563535913,
+      "exact_match_when_gold_present": 0.254957507082153,
+      "fuzzy_match": 0.4198895027624309,
+      "n_gold_present": 706
+     },
+     "nif_seller": {
+      "exact_match": 0.7320441988950276,
+      "exact_match_when_gold_present": 0.7196531791907514,
+      "fuzzy_match": 0.7320441988950276,
+      "n_gold_present": 692
+     },
+     "nif_buyer": {
+      "exact_match": 0.8494475138121547,
+      "exact_match_when_gold_present": 0.8446601941747572,
+      "fuzzy_match": 0.8494475138121547,
+      "n_gold_present": 618
+     }
+    }
+   ]
+  },
+  "tagger_hand": {
+   "seeds": [
+    {
+     "company": {
+      "exact_match": 0.255524861878453,
+      "exact_match_when_gold_present": 0.25036390101892286,
+      "fuzzy_match": 0.35220994475138123,
+      "n_gold_present": 687
+     },
+     "address": {
+      "exact_match": 0.0649171270718232,
+      "exact_match_when_gold_present": 0.04428571428571428,
+      "fuzzy_match": 0.32320441988950277,
+      "n_gold_present": 700
+     },
+     "date": {
+      "exact_match": 0.8756906077348067,
+      "exact_match_when_gold_present": 0.8756906077348067,
+      "fuzzy_match": 0.8756906077348067,
+      "n_gold_present": 724
+     },
+     "total": {
+      "exact_match": 0.8011049723756906,
+      "exact_match_when_gold_present": 0.8011049723756906,
+      "fuzzy_match": 0.8011049723756906,
+      "n_gold_present": 724
+     },
+     "iva": {
+      "exact_match": 0.6312154696132597,
+      "exact_match_when_gold_present": 0.5755627009646302,
+      "fuzzy_match": 0.6312154696132597,
+      "n_gold_present": 622
+     },
+     "invoice_number": {
+      "exact_match": 0.25828729281767954,
+      "exact_match_when_gold_present": 0.2521246458923513,
+      "fuzzy_match": 0.4088397790055249,
+      "n_gold_present": 706
+     },
+     "nif_seller": {
+      "exact_match": 0.6629834254143646,
+      "exact_match_when_gold_present": 0.653179190751445,
+      "fuzzy_match": 0.6629834254143646,
+      "n_gold_present": 692
+     },
+     "nif_buyer": {
+      "exact_match": 0.8176795580110497,
+      "exact_match_when_gold_present": 0.8025889967637541,
+      "fuzzy_match": 0.8176795580110497,
+      "n_gold_present": 618
+     }
+    }
+   ]
+  }
+ }
+}

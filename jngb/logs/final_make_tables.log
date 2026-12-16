@@ -1,0 +1,2 @@
+tables: ['table10_omission_guard.md', 'table11_bootstrap.md', 'table12_date_text_ablation.md', 'table1_extraction.md', 'table2_retrieval_router.md', 'table3_natural_qa.md', 'table4_llm_baselines.md', 'table5_topk_vs_sql.md', 'table6_corruption_sweep.md', 'table7_error_decomposition.md', 'table8_selective_answering.md', 'table9_validation.md']
+figures: ['fig1_accuracy_vs_corruption.png', 'fig2_risk_coverage.png']

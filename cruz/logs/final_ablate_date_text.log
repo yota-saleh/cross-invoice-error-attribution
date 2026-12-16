@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2260.66it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+OMP: Warning #96: Cannot form a team with 8 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+iso_dates_only (main tables) {'answer_accuracy': np.float64(0.193), 'primary_accuracy': np.float64(0.142)} {'bm25': 0.523, 'dense': 0.388, 'hybrid': 0.501}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2336.96it/s]
+with_month_quarter_year_words {'answer_accuracy': np.float64(0.187), 'primary_accuracy': np.float64(0.138)} {'bm25': 0.557, 'dense': 0.387, 'hybrid': 0.52}
