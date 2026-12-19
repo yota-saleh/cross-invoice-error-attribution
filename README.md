@@ -3,7 +3,7 @@
 Code, data splits, predictions and result tables for the paper
 
 > **Where Cross-Invoice Answers Go Wrong: Attributing Extraction Errors in Retrieval-Augmented Question Answering over Invoice Collections**
-> Aya M. Al-Zoghby, Aya S. Saleh, Ahmed Ebada, Khaled Shaalan (submitted, 2026).
+> Aya S. Saleh, Ahmed Ebada, Khaled Shaalan, Aya M. Al-Zoghby (submitted to the Journal of Intelligent Information Systems, 2026).
 
 The study asks why a total computed over many invoices is wrong. An answer counts as correct only when its value **and** its exact set of supporting invoices are right, and the monetary error of every returned sum is split exactly into three parts: wrong values on correctly selected invoices, extra invoices that should not have been counted, and required invoices that were omitted.
 
@@ -15,8 +15,8 @@ The study asks why a total computed over many invoices is wrong. An answer count
 jngb/       JNGB InvoiceBenchmark, 200 synthetic EUR invoices (Tesseract OCR)
 sparrow/    Sparrow invoices by Katana ML, 493 synthetic USD invoices (Tesseract OCR)
 cruz/       Cruz & Castelli, 724 real phone photographs of Portuguese receipts (RapidOCR)
-paper_figures/   make_figures.py and Figures 2 and 3 of the paper, drawn from the result tables
-docs/       pipeline overview (Figure 1)
+paper_figures/   make_fig1.py (pipeline flowchart) and make_figures.py (Figures 2 and 3, drawn from the result tables)
+docs/       pipeline overview (Figure 1 of the paper)
 ```
 
 Each corpus folder is a self-contained pipeline with the same layout:
