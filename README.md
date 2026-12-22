@@ -61,7 +61,7 @@ python paper_figures/make_figures.py
 
 ## Trained models
 
-The cross-fitted tagger heads, the intent routers and the risk models are attached to the GitHub release **v1.0** as `checkpoints_v1.zip`. Unzip it so that each corpus gets its own `checkpoints/` folder (`jngb/checkpoints/`, `sparrow/checkpoints/`, `cruz/checkpoints/`).
+The trained tagger heads, intent routers and risk models are not stored in this repository. The driver scripts above train them from the original data and write them to each corpus's `checkpoints/` folder (`jngb/checkpoints/`, `sparrow/checkpoints/`, `cruz/checkpoints/`).
 
 ## Data protection
 
