@@ -11,6 +11,7 @@ authors:
     given-names: Aya S.
     affiliation: Damietta University
     email: aya.saleh92@gmail.com
+    orcid: "https://orcid.org/0009-0000-8970-0895"
   - family-names: Ebada
     given-names: Ahmed
     affiliation: Damietta University
@@ -20,6 +21,7 @@ authors:
   - family-names: Al-Zoghby
     given-names: Aya M.
     affiliation: New Giza University
+    orcid: "https://orcid.org/0000-0002-3483-1457"
 keywords:
   - retrieval-augmented generation
   - invoice processing

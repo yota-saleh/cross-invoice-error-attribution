@@ -16,7 +16,7 @@ jngb/       JNGB InvoiceBenchmark, 200 synthetic EUR invoices (Tesseract OCR)
 sparrow/    Sparrow invoices by Katana ML, 493 synthetic USD invoices (Tesseract OCR)
 cruz/       Cruz & Castelli, 724 real phone photographs of Portuguese receipts (RapidOCR)
 paper_figures/   make_fig1.py (pipeline flowchart) and make_figures.py (Figures 2 and 3, drawn from the result tables)
-docs/       pipeline overview (Figure 1 of the paper)
+docs/       pipeline overview (Figure 1 of the paper; AI-generated with ChatGPT)
 ```
 
 Each corpus folder is a self-contained pipeline with the same layout:
@@ -78,3 +78,7 @@ The code in this repository is released under the MIT licence (see `LICENSE`).
 ## Citation
 
 If you use this code or the question benchmarks, please cite the paper (see `CITATION.cff`). The full reference will be added after publication.
+
+## Figure 1
+
+Figure 1 of the paper (`paper_figures/Figure1_pipeline_AI.png`, also `docs/pipeline_overview.png`) is a schematic generated with ChatGPT (OpenAI) and is labelled as AI-generated. A code-drawn version of the same pipeline (`paper_figures/Figure1_pipeline_drawn.*`) is produced by `paper_figures/make_fig1.py`.
